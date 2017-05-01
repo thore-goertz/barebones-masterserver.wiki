@@ -1,8 +1,9 @@
 To make use of the Lobbyteams i added some code to get the player team information on the server instance.
 In the "ModifiedNetworkManager.cs" u can than make use of that (for example in OnPlayerJoined)
 
-<br>I recommend to override the OnPlayerJoined() in UnetGameRoom.cs with your own script and <br>maybe make your Own UnetMsfPlayer script etc. 
-<br>This is just a dirty example :D
+<br>I recommend to override the OnPlayerJoined() in UnetGameRoom.cs with your own script and <br>maybe make your Own UnetMsfPlayer script etc.
+<br> U should also be able to retrieve the LobbyMemberData directly in your "ModifiedNetworkManager.cs"
+<br>This is just a dirty example :D but i will continue to work on the LobbyModule and add some clean scripts
 ```C#
 private void OnPlayerJoined(UnetMsfPlayer player)
 {      
